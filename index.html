@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="PULSE Fitness — тренировки, тренеры и расписание занятий">
+  <title>PULSE — фитнес-клуб</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+<header class="navbar">
+  <a href="#home" class="logo">PULSE<span>.</span></a>
+  <nav class="nav-links" id="navLinks">
+    <a href="#home">Главная</a><a href="#workouts">Тренировки</a><a href="#trainers">Тренеры</a><a href="#schedule">Расписание</a>
+  </nav>
+  <div class="nav-actions"><a href="#workouts" class="nav-button">В клуб <span>↗</span></a><button class="account-button" id="accountOpen">Войти / Регистрация</button></div>
+  <button class="mobile-menu" id="mobileMenu" aria-label="Открыть меню">☰</button>
+</header>
+<section class="hero" id="home">
+ <div class="hero-content">
+  <div class="eyebrow"><span class="live-dot"></span>ТВОЙ ФИТНЕС. ТВОИ ПРАВИЛА.</div>
+  <h1>ФИТНЕС БЕЗ<br><span>ГРАНИЦ.</span><br>НАЧНИ МЕНЯТЬСЯ<br><span>СЕГОДНЯ.</span></h1>
+  <p>Это больше, чем просто тренировка. Это стиль жизни. Открой в себе силу, испытай себя и раскрой свой потенциал.</p>
+  <div class="hero-actions"><a href="#workouts" class="primary-button">Выбрать тренировку <span>→</span></a><a href="#schedule" class="text-button">Расписание</a></div>
+  <div class="hero-stats"><div><strong>2.5K<span>+</span></strong><small>АКТИВНЫХ УЧАСТНИКОВ</small></div><div><strong>15<span>+</span></strong><small>ОПЫТНЫХ ТРЕНЕРОВ</small></div><div><strong>30<span>+</span></strong><small>ЗАНЯТИЙ В НЕДЕЛЮ</small></div></div>
+ </div>
+ <div class="hero-image"><div class="image-overlay"></div><div class="hero-image-label"><span></span><span>НИКАКИХ ОТГОВОРОК. ТОЛЬКО РЕЗУЛЬТАТ.</span></div><div class="floating-card"><div class="floating-icon"><span class="emoji">♨</span></div><div><strong>Будь последовательным.</strong><small>Маленькие шаги. Большие результаты.</small></div></div></div>
+ <div class="hero-bottom"><span>ЛИСТАЙТЕ ВНИЗ</span><div class="scroll-line"></div><span>С 2026 ГОДА</span></div>
+</section>
+<section class="features">
+ <div class="feature"><span>ϟ</span><div><strong>Тренируйся по-своему</strong><span>Гибкие планы тренировок</span></div></div>
+ <div class="feature"><span>♙</span><div><strong>Опытные тренеры</strong><span>Профессиональная поддержка</span></div></div>
+ <div class="feature"><span>↗</span><div><strong>Реальный прогресс</strong><span>Следи за результатами</span></div></div>
+</section>
+<section class="section workouts-section" id="workouts">
+ <div class="section-heading"><div><span class="section-label">НАЙДИ СВОЮ ЭНЕРГИЮ</span><h2>ВЫБЕРИ СВОЮ <span>ТРЕНИРОВКУ.</span></h2><p>Занятия, которые помогут бросить себе вызов и стать сильнее.</p></div><span class="section-number">01 — 04</span></div>
+ <div class="filters" id="filters"></div><div class="workout-grid" id="workoutGrid"></div>
+</section>
+<section class="section trainers-section" id="trainers">
+ <div class="section-heading"><div><span class="section-label">НАША КОМАНДА</span><h2>ТРЕНИРУЙСЯ С <span>ЛУЧШИМИ.</span></h2><p>Люди, которые помогут выйти за пределы возможностей.</p></div><span class="section-number">02 — 04</span></div>
+ <div class="trainer-grid" id="trainerGrid"></div>
+</section>
+<section class="visual-break"><div class="visual-break-image"></div><div class="visual-break-copy"><span class="section-label">НЕ ОСТАНАВЛИВАЙСЯ</span><h2>СИЛА — ЭТО<br><span>ПРИВЫЧКА.</span></h2><p>Каждая тренировка приближает тебя к лучшей версии себя.</p></div></section>
+<section class="section schedule-section" id="schedule">
+ <div class="section-heading"><div><span class="section-label">ВРЕМЯ ДЕЙСТВОВАТЬ</span><h2>ТВОЁ СЛЕДУЮЩЕЕ <span>ЗАНЯТИЕ.</span></h2><p>Выбери удобное время и начни двигаться к цели.</p></div><span class="section-number">03 — 04</span></div>
+ <div class="schedule-list" id="scheduleList"></div>
+</section>
+<section class="section bookings-section" id="myBookings">
+ <div class="section-heading"><div><span class="section-label">ТВОЙ ПРОГРЕСС</span><h2>МОИ <span>ЗАПИСИ.</span></h2><p>Здесь собраны тренировки, которые ты забронировал.</p></div><span class="section-number">04 — 04</span></div>
+ <div id="myBookingsList" class="my-bookings-list"></div>
+</section>
+<section class="cta-section"><span class="section-label">ВРЕМЯ ПРИШЛО</span><h2>ТВОЙ ЕДИНСТВЕННЫЙ<br>СОПЕРНИК — <span>ТЫ.</span></h2><p>Начни сегодня. Стань сильнее завтра.</p><a href="#workouts" class="primary-button">Начать свой путь <span>→</span></a></section>
+<footer class="footer"><a href="#home" class="logo">PULSE<span>.</span></a><p>© 2026 PULSE FITNESS. ВСЕ ПРАВА ЗАЩИЩЕНЫ.</p><a href="#home">НАВЕРХ ↑</a></footer>
+</div>
+<div class="modal-backdrop" id="accountModal" hidden>
+ <div class="booking-modal account-modal">
+  <button class="modal-close" id="accountClose" aria-label="Закрыть">×</button>
+  <div class="account-tabs"><button class="account-tab active" data-tab="register">Регистрация</button><button class="account-tab" data-tab="login">Вход</button></div>
+  <span class="section-label">ЛИЧНЫЙ КАБИНЕТ PULSE</span><h2 id="accountTitle">СОЗДАЙ <span>АККАУНТ.</span></h2>
+  <form id="accountForm">
+   <label for="accountName">Имя</label><input id="accountName" placeholder="Как к тебе обращаться" required>
+   <label for="accountEmail">Электронная почта</label><input id="accountEmail" type="email" placeholder="you@example.com" required>
+   <label for="accountPassword">Пароль</label><input id="accountPassword" type="password" minlength="6" placeholder="Минимум 6 символов" required>
+   <p class="form-hint" id="accountHint">Создай аккаунт, чтобы видеть свои записи на этом устройстве.</p>
+   <button class="primary-button submit-booking" id="accountSubmit" type="submit">Зарегистрироваться <span>→</span></button>
+  </form>
+  <button class="logout-button" id="logoutButton" hidden>Выйти из аккаунта</button>
+ </div>
+</div>
+<div class="modal-backdrop" id="bookingModal" hidden>
+ <div class="booking-modal">
+  <button class="modal-close" id="modalClose" aria-label="Закрыть">×</button>
+  <div id="bookingFormArea">
+   <span class="section-label">ТВОЙ СЛЕДУЮЩИЙ ШАГ</span><h2>ЗАПИШИСЬ НА <span>ТРЕНИРОВКУ.</span></h2><p class="modal-subtitle">Заполни форму, чтобы забронировать место.</p>
+   <div class="selected-class"><span>◆</span><div><strong id="selectedWorkoutName"></strong><span id="selectedWorkoutMeta"></span></div></div>
+   <form id="bookingForm">
+    <label for="bookingName">Твоё имя</label><input id="bookingName" required placeholder="Введи своё имя">
+    <label for="bookingEmail">Электронная почта</label><input id="bookingEmail" type="email" required placeholder="you@example.com">
+    <label for="bookingDate">Дата занятия</label><input id="bookingDate" type="date" required>
+    <label>Выбери время</label><div class="time-options" id="timeOptions"></div>
+    <button type="submit" class="primary-button submit-booking">Подтвердить запись <span>→</span></button>
+   </form>
+  </div>
+  <div class="success-message" id="successMessage" hidden><div class="success-icon">✓</div><h2>ТЫ <span>ЗАПИСАН!</span></h2><p>Твоя заявка сохранена на этом устройстве.</p><div class="success-details" id="successDetails"></div><button class="primary-button" id="doneButton">Готово <span>→</span></button></div>
+ </div>
+</div>
+<script src="script.js"></script>
+</body></html>
